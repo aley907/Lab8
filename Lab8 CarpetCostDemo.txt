@@ -1,0 +1,27 @@
+--- 🏠 Carpet Cost Calculator ---
+Enter room name : Master Room
+Enter room length in feet : 8.3
+Enter room width in feet : 10.5
+Enter carpet cost per sq ft : 6.97
+
+--- Test Case 1: Master Room ---
+Printing masterRoom object:
+Master Room (8.3 x 10.5 ft)
+	Area: 87.15 sq ft
+	Cost per sq ft: $6.97
+	Total Cost: $607.44
+
+
+Enter SECOND room name ): Living Room 
+Enter SECOND room length in feet : 12.4
+Enter SECOND room width in feet : 15.6
+Enter SECOND carpet cost per sq ft : 9.76
+
+--- Test Case 2: Living Room ---
+Printing livingRoom object:
+Living Room  (12.4 x 15.6 ft)
+	Area: 193.44 sq ft
+	Cost per sq ft: $9.76
+	Total Cost: $1887.97
+
+--- Program finished ---
